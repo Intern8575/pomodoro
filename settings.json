@@ -1,0 +1,10 @@
+{
+  "focus_minutes": 25,
+  "short_minutes": 5,
+  "long_minutes": 15,
+  "long_interval": 4,
+  "auto_start_break": true,
+  "auto_start_focus": false,
+  "sound": true,
+  "always_on_top": true
+}
